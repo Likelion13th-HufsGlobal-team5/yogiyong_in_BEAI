@@ -1,0 +1,58 @@
+# ===== Docs (원하면 주석 해제해서 무시) =====
+# HELP.md
+
+# ===== Gradle =====
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+**/out/
+
+# ===== STS / Eclipse =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+**/bin/
+
+# ===== NetBeans =====
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== OS / Logs =====
+.DS_Store
+Thumbs.db
+*.log
+logs/
+hs_err_pid*.log
+
+# ===== Env files =====
+.env
+.env.*
+
+# ===== Spring Boot configuration (민감정보 커밋 금지) =====
+src/main/resources/application.yml
+src/main/resources/application-*.yml
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# 민감정보 포함된 설정 파일은 커밋 금지
+src/main/resources/primal-arcadia-469919-i4-e07943ee477d.json
+
+# 예시 설정 파일은 커밋 허용 (팀 공유용)
+!src/main/resources/application-example.yml
